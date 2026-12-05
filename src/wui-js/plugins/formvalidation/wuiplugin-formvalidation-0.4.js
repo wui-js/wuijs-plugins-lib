@@ -11,6 +11,8 @@ class WUIPluginFormValidation {
 	static version = "0.4";
 	static #privates = new WeakMap();
 
+	static #componentSelector = ".wui-selectpicker, .wui-datepicker, .wui-timepicker, .wui-colorpicker, .wui-switch, .wui-intensity";
+
 	static #escapeRegExp(str) {
 		return str.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 	}
@@ -93,7 +95,11 @@ class WUIPluginFormValidation {
 			const field = form.getField(name, position);
 			const input = form.getInput(name, position);
 			const icon = field.querySelector(".wui-icon:last-child");
-			input.addEventListener("focus", () => {
+			const component = input.parentElement.matches(this.#componentSelector) ? input.parentElement : null;
+			const onActivate = () => {
+				if (component?.classList.contains("disabled")) {
+					return;
+				}
 				if (field.classList.contains("invalid")) {
 					if (name.match(/password/i)) {
 						field.classList.remove("invalid");
@@ -114,7 +120,9 @@ class WUIPluginFormValidation {
 						});
 					}
 				}
-			});
+			};
+			(component ?? input).addEventListener(component ? "focusin" : "focus", onActivate);
+			component?.addEventListener("click", onActivate);
 			if (icon && name.match(/password/i)) {
 				icon.addEventListener("click", () => {
 					if (input.type.match(/password/i)) {

@@ -7,6 +7,41 @@
 
 # Registro de Cambios
 
+## [v0.18.0] - 2026-12-04
+
+Características:
+
+1. Se sincronizó la versión con `wuijs-main-lib` `0.18.0`.
+2. Se actualizó versión clase WUIPluginBodyTheme a `0.17`.
+	- Se actualizó el tema `ntapple` a `0.2` (`ntapple/settings-0.2.css`, `light-0.2.css` y `dark-0.2.css`).
+	- Se declararon las variables de WUITable `0.15` `--wui-table-column-textsize`, `--wui-table-row-textsize`, `--wui-table-mobile-column-textsize` y `--wui-table-mobile-row-textsize` en el núcleo y en los temas `default` y `ntapple`, y se eliminaron `--wui-table-textsize` y `--wui-table-mobile-textsize`. Las filas conservan el tamaño anterior (`default`: `14px`; `ntapple`: `13px`; núcleo: `--wuiplugin-bodytheme-textsize-normal`) y las columnas son 1px menores (`13px`, `12px` y `calc(var(--wuiplugin-bodytheme-textsize-normal) - 1px)`).
+	- Se declararon las variables de WUIList `0.14` `--wui-list-row-leftpadding`, `--wui-list-row-rightpadding`, `--wui-list-row-borderleftinset` y `--wui-list-row-borderrightinset` en el núcleo y en los temas `default` y `ntapple`.
+	- Se declaró la variable `--wui-form-label-inline-lines` (`2`) en el núcleo y en los temas `default` y `ntapple`, para WUIForm `0.17`.
+	- La sección de variables de WUITabs pasó a ir después de las de WUISlider y WUIPaging, según el nuevo orden canónico de WUI/JS Main Lib.
+	- Se declararon las variables nuevas de WUITabs `0.9` en el núcleo y en los temas `default` y `ntapple`: `--wui-tabs-tab-height`, `--wui-tabs-tab-margin`, `--wui-tabs-tab-borderradius`, las de estado deshabilitado (`--wui-tabs-tab-*-disabled`) y las del estilo `strip` (`--wui-tabs-tab-strip-*`). En los bloques de alto contraste se redefinen las de color con los valores de los equivalentes de WUIButton.
+	- En el tema `ntapple`, `--wui-modal-footer-justify` cambia de `flex-end` a `center`, para que los botones del pie del modal queden centrados en escritorio.
+	- Se declararon las variables de WUIButtonbar `0.1` (`--wui-buttonbar-*`) en el núcleo y en los temas `default` y `ntapple`. En los bloques de alto contraste se redefinen las de color con los valores de los equivalentes de WUIButton.
+	- En el tema `ntapple` la barra emula el control segmentado de macOS/iOS: fondo gris con borde semitransparente de `1px` (negro al 10% en modo claro, blanco al 12% en modo oscuro) y sin sombra, relleno de `2px`, botón seleccionado blanco en modo claro (`#636366` en modo oscuro) con sombra, texto en el color de texto activo de `13px` y separadores grises, transparentes junto al botón seleccionado.
+	- Se declaró la variable `--wuiview-datalist-header-remove-textcolor` en el núcleo de WUIPluginBodyTheme `0.17`, para WUIViewDatalist `0.2`.
+	- `--wuiview-datalist-header-remove-textcolor` toma el color de peligro del tema (`--wuiplugin-bodytheme-utilitycolor-danger`) en el núcleo de WUIPluginBodyTheme `0.17`, en vez de `--wui-button-danger-bgcolor-out`. En el tema `ntapple` ese color de botón es el gris de fondo de la botonera, así que el ícono de eliminar no se veía al seleccionar un registro. Los archivos `light` y `dark` de `ntapple` declaran `#d70015` y `#ff6961`.
+	- Se mapearon `--wui-form-input-borderradius` y `--wui-form-mobile-input-borderradius` en los `settings` de los temas, para el estilo `"box"` de WUIForm `0.17`: en `default` miden la mitad del alto del campo (esquinas redondeadas, el aspecto del antiguo `roundborder`) y en `ntapple` `10px`, como los campos de Apple.
+	- En el tema `ntapple`, `--wui-buttonbar-button-textcolor-over` toma el azul de resalte (`--wuiplugin-bodytheme-utilitycolor-highlight`) en vez del color de texto activo, de modo que el texto y el ícono de un botón de WUIButtonbar en hover quedan azules.
+	- Se mapeó `--wui-tabs-tab-borderradius` en los `settings` de los temas, para el estilo `"join"` y `"strip"` de WUITabs `0.9`: en `default` y `ntapple` mide la mitad de `--wui-tabs-tab-height` (pestañas redondeadas, el aspecto de los antiguos `roundjoin` y `roundstrip`).
+	- Se declararon en el núcleo de WUIPluginBodyTheme `0.17` las variables `--wui-form-outertext-*` y se renombraron `--wui-form-small-textsize` y `--wui-form-mobile-small-textsize` a `--wui-form-smalltextsize` y `--wui-form-mobile-smalltextsize`, para WUIForm `0.17`.
+	- En el tema `ntapple`, las fuentes de título y texto anteponen `-apple-system, BlinkMacSystemFont` a `"SanFrancisco"`, de modo que en macOS e iOS se usa la fuente del sistema (SF Pro, con todos sus pesos y el cambio automático entre los cortes Text y Display); en las demás plataformas se mantiene `"SanFrancisco"`.
+	- En el tema `ntapple`, `--wuiplugin-bodytheme-textweight` cambia de `300` a `400`, el peso Regular que usa Apple en el texto de interfaz.
+	- En el tema `ntapple`, `--wui-list-row-textcolor-out` toma el color de texto activo al 85%, como `labelColor` de macOS; con `prefers-contrast: more` vuelve al 100%.
+	- En el tema `ntapple`, nueva variante `tinted` (clase adicional junto a `ntapple`): en modo oscuro los grises de superficie y borde toman el tinte azul verdoso que macOS aplica con el fondo de pantalla. El tinte se puede cambiar con `--wuiplugin-bodytheme-tintcolor-dark`, un color del que se toman el matiz y la saturación (`a b` de OKLab), manteniendo la luminosidad de cada uso (por defecto `#2b3034`); también tiñe el fondo del botón seleccionado de WUIButtonbar en modo oscuro. No aplica con `prefers-contrast: more` y no forma parte de `light-0.2.css` ni `dark-0.2.css`.
+	- Se declararon las variables `--wui-menubar-submenu-opener-openicon-src` y `--wui-menubar-submenu-opener-closeicon-src` de WUIMenubar 0.12. Se declara `--wui-menubar-closeicon-src` y se retiran `--wui-menubar-opener-closeicon-src` y `--wui-menubar-mobile-opener-closeicon-src`. Las variables `--wui-menubar-expander-*` se reemplazan por `--wui-menubar-close-bgcolor` y `--wui-menubar-close-iconcolor`, y se retiran `-expander-expandicon-src` y `-expander-contracticon-src`, porque WUIMenubar 0.12 elimina el botón expansor.
+	- Se declaró la variable `--wui-menubar-submenu-button-textsize` de WUIMenubar 0.12 en el núcleo de WUIPluginBodyTheme `0.17`, con `--wuiplugin-bodytheme-textsize-normal`, el mismo token de las opciones de WUISelectpicker (`14px` en `default`, `13px` en `ntapple`). En el tema `ntapple`, `--wui-menubar-button-textsize` (etiqueta de los botones de la barra) toma `--wuiplugin-bodytheme-textsize-normal` (`13px`) en vez de `small` (`11px`); el tooltip mantiene `--wui-menubar-tooltip-textsize` en `11px`.
+	- `--wui-menubar-shadow` toma la sombra de la caja de WUISelectpicker en el núcleo de WUIPluginBodyTheme `0.17`: `--wuiplugin-bodytheme-shadowcolor-low` al `20%`, `0px 8px 24px` (antes `40%` en `default` y `10%` en `ntapple`, `0px 4px 12px`). Los ajustes de `default` y `ntapple` ya no la redefinen. La sombra de WUISelectpicker no cambia.
+	- En el núcleo de WUIPluginBodyTheme `0.17`, `--wui-menubar-submenu-button-iconsize` y `--wui-selectpicker-box-option-iconsize` pasan de `24px` a `20px`. Los íconos de la barra de WUIMenubar mantienen `24px`.
+	- En el núcleo de WUIPluginBodyTheme `0.17`, `--wui-selectpicker-box-option-bgcolor-over` toma el color de over del submenú de WUIMenubar: `--wuiplugin-bodytheme-bordercolor-high` al `40%` (antes `--wuiplugin-bodytheme-bgcolor-over`).
+	- Se declaró la variable `--wui-menubar-mobile-submenu-button-textsize` de WUIMenubar 0.12 en el núcleo de WUIPluginBodyTheme `0.17`, con el valor de `--wui-selectpicker-mobile-box-option-textsize` (`max(16px, var(--wuiplugin-bodytheme-textsize-large))`).
+	- `--wui-table-textsize` toma el tamaño de texto de las opciones de WUISelectpicker de cada tema: `14px` en `default` (antes `12px`) y `13px` en `ntapple` (antes `11px`); en el núcleo usa `--wuiplugin-bodytheme-textsize-normal`.
+3. Se modificó la clase WUIPluginFormValidation `0.4`, sin cambio de versión.
+	- `prepare()` escucha `focusin` y `click` en el componente WUI (`selectpicker`, `datepicker`, `timepicker`, `colorpicker`, `switch` o `intensity`) que contiene al input, en vez de `focus` en el input. El `<select>`, `<input type="date">`, `<input type="color">` y similares internos están ocultos y no reciben foco, por lo que el estado `invalid` y su ícono quedaban pegados. Un componente con la clase `disabled` no limpia el estado.
+
 ## [v0.17.0] - 2026-11-07
 
 Características:

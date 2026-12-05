@@ -14,9 +14,9 @@
 |                       | |
 | --------------------- | --- |
 | **Nombre librería**   | `wuijs-plugins-lib` |
-| **Versión librería**  | `0.17.0` ([Registro de Cambios](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/CHANGELOG-es.md)) |
+| **Versión librería**  | `0.18.0` ([Registro de Cambios](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/CHANGELOG-es.md)) |
 | **Paquete npm**       | `@wui-js/plugins` ([npm](https://www.npmjs.com/package/@wui-js/plugins)) |
-| **Versión documento** | `0.17.0.20261107.0` |
+| **Versión documento** | `0.18.0.20261121.0` |
 | **Licencia**          | `Licencia Apache 2.0` |
 | **Autor**             | `Sergio E. Belmar V. <wuijs.project@gmail.com>` |
 | **Repositorio**       | [https://github.com/wui-js/wuijs-plugins-lib](https://github.com/wui-js/wuijs-plugins-lib) |
@@ -68,7 +68,7 @@ WUI/JS Plugins Lib es parte del proyecto WUI/JS, que consta actualmente de 8 rep
 
 | Nombre Clase                                                                                                                                | Versión | Descripción |
 | ------------------------------------------------------------------------------------------------------------------------------------------- |:-------:| ----------- |
-| [WUIPluginBodyTheme](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/classes/bodytheme/wuiplugin-bodytheme-es.md)                | `0.16`  | Plugin para el manejo de temas prediseñados y modo claro y oscuro. |
+| [WUIPluginBodyTheme](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/classes/bodytheme/wuiplugin-bodytheme-es.md)                | `0.17`  | Plugin para el manejo de temas prediseñados y modo claro y oscuro. |
 | [WUIPluginFormValidation](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/classes/formvalidation/wuiplugin-formvalidation-es.md) | `0.4`   | Extensión de validación de campos para WUIForm. |
 | [WUIPluginFormHttp](https://github.com/wui-js/wuijs-plugins-lib/blob/main/docs/classes/formhttp/wuiplugin-formhttp-es.md)                   | `0.2`   | Extensión de transporte de datos para WUIForm (envío JSON). |
 | [WUIPluginSelector](#wuiplugin-selector) `(deprecado)`                                                                                      | `0.4`   | Selector modal basado en WUIModal. |
@@ -112,7 +112,7 @@ Para instalar la biblioteca WUI/JS Plugins, debe ser clonada desde el repositori
 Suponiendo que el proyecto donde se implementará tenga un directorio de código fuente `./src` y, dentro de este, un directorio de librerías `./src/libraries`, debe escribir lo siguiente en la terminal:
 
 ```bash
-git clone --branch v0.17.0 https://git@github.com/wui-js/wuijs-plugins-lib.git
+git clone --branch v0.18.0 https://git@github.com/wui-js/wuijs-plugins-lib.git
 cp -r ./wuijs-plugins-lib/src/wui-js/ ../src/libraries/
 ```
 

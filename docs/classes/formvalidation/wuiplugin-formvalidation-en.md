@@ -21,7 +21,7 @@ Array-type inputs (`name="...[]"`) are supported transparently: every method res
 
 | Class     | Version | Description |
 | --------- |:-------:| ----------- |
-| `WUIForm` | `0.16`  | Base class extended by the plugin. Required. |
+| `WUIForm` | `0.17`  | Base class extended by the plugin. Required. |
 
 ## Sources
 
@@ -51,7 +51,7 @@ It does not have instance properties.
 | ----------------- | ----------- | ----------- |
 | getNames          | `array`     | `validation.getNames()`<br><br>Returns the `name` attribute of every input marked with the `.validate` class within the form body. |
 | getValues         | `object`    | `validation.getValues()`<br><br>Returns a `{ name: value }` map built from `getNames()` and `getValue(name, position)`. For array-type inputs (`name="...[]"`), the value at that key is an `array` holding one entry per occurrence, indexed by position. |
-| prepare           | `void`      | `validation.prepare()`<br><br>Wires each `.validate` input: on `focus`, clears its `invalid` state (resetting password inputs and toggling the trailing `.wui-icon`); for inputs whose name matches `/password/i`, also wires a click handler on the trailing icon to toggle the input's `type` between `password` and `text`. |
+| prepare           | `void`      | `validation.prepare()`<br><br>Wires each `.validate` input: on `focus` of the input or, when the input belongs to a WUI `selectpicker`, `datepicker`, `timepicker`, `colorpicker`, `switch` or `intensity` component, on `focusin` or `click` on the component (not on its inner input), clears its `invalid` state (a component with the `disabled` class does not clear it) (resetting password inputs and toggling the trailing `.wui-icon`); for inputs whose name matches `/password/i`, also wires a click handler on the trailing icon to toggle the input's `type` between `password` and `text`. |
 | clear             | `void`      | `validation.clear()`<br><br>Removes the `invalid` class from every `.invalid` field. |
 | reset             | `void`      | `validation.reset()`<br><br>Removes the `invalid` class from every `.invalid` field and leave the input value empty. |
 | resetAll          | `void`      | `validation.resetAll()`<br><br>Removes the `invalid` class from each field with `.validate` data input. and leave the input value empty. |
@@ -64,7 +64,7 @@ It does not have instance properties.
 HTML head:
 
 ```html
-<script type="text/javascript" src="./libraries/wui-js/main/form/wui-form-0.16.js"></script>
+<script type="text/javascript" src="./libraries/wui-js/main/form/wui-form-0.17.js"></script>
 <script type="text/javascript" src="./libraries/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.4.js"></script>
 ```
 

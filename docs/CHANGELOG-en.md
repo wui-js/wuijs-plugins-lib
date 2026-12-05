@@ -7,6 +7,41 @@
 
 # Change Log
 
+## [v0.18.0] - 2026-12-04
+
+Features:
+
+1. Synced the version with `wuijs-main-lib` `0.18.0`.
+2. Updated WUIPluginBodyTheme class version to `0.17`.
+	- Updated the `ntapple` theme to `0.2` (`ntapple/settings-0.2.css`, `light-0.2.css` and `dark-0.2.css`).
+	- Declared the WUITable `0.15` variables `--wui-table-column-textsize`, `--wui-table-row-textsize`, `--wui-table-mobile-column-textsize` and `--wui-table-mobile-row-textsize` in the core and in the `default` and `ntapple` themes, and removed `--wui-table-textsize` and `--wui-table-mobile-textsize`. The rows keep the previous size (`default`: `14px`; `ntapple`: `13px`; core: `--wuiplugin-bodytheme-textsize-normal`) and the columns are 1px smaller (`13px`, `12px` and `calc(var(--wuiplugin-bodytheme-textsize-normal) - 1px)`).
+	- Declared the WUIList `0.14` variables `--wui-list-row-leftpadding`, `--wui-list-row-rightpadding`, `--wui-list-row-borderleftinset` and `--wui-list-row-borderrightinset` in the core and in the `default` and `ntapple` themes.
+	- Declared the `--wui-form-label-inline-lines` variable (`2`) in the core and in the `default` and `ntapple` themes, for WUIForm `0.17`.
+	- The WUITabs variables section now goes after the WUISlider and WUIPaging ones, following the new canonical order of WUI/JS Main Lib.
+	- Declared the new WUITabs `0.9` variables in the core and in the `default` and `ntapple` themes: `--wui-tabs-tab-height`, `--wui-tabs-tab-margin`, `--wui-tabs-tab-borderradius`, the disabled state ones (`--wui-tabs-tab-*-disabled`) and the `strip` style ones (`--wui-tabs-tab-strip-*`). The high contrast blocks redefine the color ones with the values of their WUIButton equivalents.
+	- In the `ntapple` theme, `--wui-modal-footer-justify` changes from `flex-end` to `center`, so the modal footer buttons are centered on desktop.
+	- Declared the WUIButtonbar `0.1` variables (`--wui-buttonbar-*`) in the core and in the `default` and `ntapple` themes. The high contrast blocks redefine the color ones with the values of their WUIButton equivalents.
+	- In the `ntapple` theme the bar emulates the macOS/iOS segmented control: gray background with a semi-transparent `1px` border (black at 10% in light mode, white at 12% in dark mode) and no shadow, `2px` padding, white selected button in light mode (`#636366` in dark mode) with shadow, `13px` text in the active text color and gray separators, transparent next to the selected button.
+	- Declared the `--wuiview-datalist-header-remove-textcolor` variable in the WUIPluginBodyTheme `0.17` core, for WUIViewDatalist `0.2`.
+	- `--wuiview-datalist-header-remove-textcolor` takes the theme danger color (`--wuiplugin-bodytheme-utilitycolor-danger`) in the WUIPluginBodyTheme `0.17` core, instead of `--wui-button-danger-bgcolor-out`. In the `ntapple` theme that button color is the buttonbar background gray, so the remove icon was invisible when a record was selected. The `ntapple` `light` and `dark` files declare `#d70015` and `#ff6961`.
+	- Mapped `--wui-form-input-borderradius` and `--wui-form-mobile-input-borderradius` in the theme `settings`, for the `"box"` style of WUIForm `0.17`: in `default` they are half the field height (rounded corners, the look of the former `roundborder`) and in `ntapple` `10px`, like Apple fields.
+	- In the `ntapple` theme, `--wui-buttonbar-button-textcolor-over` takes the highlight blue (`--wuiplugin-bodytheme-utilitycolor-highlight`) instead of the active text color, so the text and icon of a WUIButtonbar button on hover are blue.
+	- Mapped `--wui-tabs-tab-borderradius` in the theme `settings`, for the `"join"` and `"strip"` styles of WUITabs `0.9`: in `default` and `ntapple` it is half of `--wui-tabs-tab-height` (rounded tabs, the look of the former `roundjoin` and `roundstrip`).
+	- Declared the `--wui-form-outertext-*` variables in the WUIPluginBodyTheme `0.17` core and renamed `--wui-form-small-textsize` and `--wui-form-mobile-small-textsize` to `--wui-form-smalltextsize` and `--wui-form-mobile-smalltextsize`, for WUIForm `0.17`.
+	- In the `ntapple` theme, the title and text fonts put `-apple-system, BlinkMacSystemFont` before `"SanFrancisco"`, so macOS and iOS use the system font (SF Pro, with all its weights and the automatic switch between the Text and Display cuts); other platforms keep `"SanFrancisco"`.
+	- In the `ntapple` theme, `--wuiplugin-bodytheme-textweight` changes from `300` to `400`, the Regular weight Apple uses for interface text.
+	- In the `ntapple` theme, `--wui-list-row-textcolor-out` takes the active text color at 85%, like macOS `labelColor`; with `prefers-contrast: more` it goes back to 100%.
+	- In the `ntapple` theme, new `tinted` variant (an extra class next to `ntapple`): in dark mode the surface and border grays take the blue-green tint macOS applies from the wallpaper. The tint can be changed with `--wuiplugin-bodytheme-tintcolor-dark`, a color whose hue and chroma (OKLab `a b`) are taken while each role keeps its lightness (default `#2b3034`); it also tints the WUIButtonbar selected button background in dark mode. It does not apply with `prefers-contrast: more` and is not part of `light-0.2.css` or `dark-0.2.css`.
+	- Declared the WUIMenubar 0.12 variables `--wui-menubar-submenu-opener-openicon-src` and `--wui-menubar-submenu-opener-closeicon-src`. Declares `--wui-menubar-closeicon-src` and removes `--wui-menubar-opener-closeicon-src` and `--wui-menubar-mobile-opener-closeicon-src`. The `--wui-menubar-expander-*` variables are replaced by `--wui-menubar-close-bgcolor` and `--wui-menubar-close-iconcolor`, and `-expander-expandicon-src` and `-expander-contracticon-src` are removed, since WUIMenubar 0.12 removes the expander button.
+	- Declared the WUIMenubar 0.12 variable `--wui-menubar-submenu-button-textsize` in the WUIPluginBodyTheme `0.17` core, with `--wuiplugin-bodytheme-textsize-normal`, the same token as WUISelectpicker options (`14px` in `default`, `13px` in `ntapple`). In the `ntapple` theme, `--wui-menubar-button-textsize` (bar button label) takes `--wuiplugin-bodytheme-textsize-normal` (`13px`) instead of `small` (`11px`); the tooltip keeps `--wui-menubar-tooltip-textsize` at `11px`.
+	- `--wui-menubar-shadow` takes the WUISelectpicker box shadow in the WUIPluginBodyTheme `0.17` core: `--wuiplugin-bodytheme-shadowcolor-low` at `20%`, `0px 8px 24px` (before `40%` in `default` and `10%` in `ntapple`, `0px 4px 12px`). The `default` and `ntapple` settings no longer redefine it. The WUISelectpicker shadow does not change.
+	- In the WUIPluginBodyTheme `0.17` core, `--wui-menubar-submenu-button-iconsize` and `--wui-selectpicker-box-option-iconsize` change from `24px` to `20px`. The WUIMenubar bar icons keep `24px`.
+	- In the WUIPluginBodyTheme `0.17` core, `--wui-selectpicker-box-option-bgcolor-over` takes the WUIMenubar submenu over color: `--wuiplugin-bodytheme-bordercolor-high` at `40%` (previously `--wuiplugin-bodytheme-bgcolor-over`).
+	- Declared the WUIMenubar 0.12 variable `--wui-menubar-mobile-submenu-button-textsize` in the WUIPluginBodyTheme `0.17` core, with the value of `--wui-selectpicker-mobile-box-option-textsize` (`max(16px, var(--wuiplugin-bodytheme-textsize-large))`).
+	- `--wui-table-textsize` takes the text size of the WUISelectpicker options of each theme: `14px` in `default` (was `12px`) and `13px` in `ntapple` (was `11px`); the core uses `--wuiplugin-bodytheme-textsize-normal`.
+3. Modified the WUIPluginFormValidation class `0.4`, without a version change.
+	- `prepare()` listens to `focusin` and `click` on the WUI component (`selectpicker`, `datepicker`, `timepicker`, `colorpicker`, `switch` or `intensity`) that contains the input, instead of `focus` on the input. The inner `<select>`, `<input type="date">`, `<input type="color">` and similar are hidden and never receive focus, so the `invalid` state and its icon stayed stuck. A component with the `disabled` class does not clear the state.
+
 ## [v0.17.0] - 2026-11-07
 
 Features:

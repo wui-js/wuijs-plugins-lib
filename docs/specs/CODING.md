@@ -1,7 +1,7 @@
 # CODING
 
 Coding rules of `wuijs-plugins-lib`. The universal specs are copies of `wuijs-specs-lib`, kept with their versioned file
-names in `docs/specs/` and `docs/specs/coding/` and never edited here (`specs-0.1.md` §6). A change to a universal spec
+names in `docs/specs/` and `docs/specs/coding/` and never edited here (`specs-0.2.md` §6). A change to a universal spec
 goes to `wuijs-specs-lib` first and reaches this library as a new version.
 
 ## Scope
@@ -15,7 +15,7 @@ The specs apply to:
 Excluded:
 
 - `legacy/`: archived versions, never edited.
-- `docs/specs/specs-0.1.md` and `docs/specs/coding/`: copies of the universal specs, validated in their source library.
+- `docs/specs/specs-0.2.md` and `docs/specs/coding/`: copies of the universal specs, validated in their source library.
 - Files ignored by git (`.claude/`, `CLAUDE.md`, `MEMORY.md`, `NOTES.md`, `__pycache__/`), except `NPM.md`.
 - Files whose format a tool defines: `package.json`, `.gitignore`, `.npmignore`.
 - `imgs/`: logos.
@@ -26,26 +26,26 @@ Excluded:
 
 | Spec                           | Version | Applies to                                                  |
 | ------------------------------ | ------- | ----------------------------------------------------------- |
-| `specs-0.1.md`                 | `0.1`   | every file in scope                                         |
-| `coding/js-0.1.md`             | `0.1`   | every JavaScript file                                       |
-| `coding/js-components-0.1.md`  | `0.1`   | the plugin classes                                          |
-| `coding/css-0.1.md`            | `0.1`   | every style sheet, theme settings included                  |
-| `coding/css-components-0.1.md` | `0.1`   | the plugin sheets (theme settings follow only `css-0.1.md`) |
+| `specs-0.2.md`                 | `0.2`   | every file in scope                                         |
+| `coding/js-0.2.md`             | `0.2`   | every JavaScript file                                       |
+| `coding/js-components-0.2.md`  | `0.2`   | the plugin classes                                          |
+| `coding/css-0.2.md`            | `0.2`   | every style sheet, theme settings included                  |
+| `coding/css-components-0.2.md` | `0.2`   | the plugin sheets (theme settings follow only `css-0.2.md`) |
 | `coding/md-0.1.md`             | `0.1`   | the documentation                                           |
 | `coding/py-0.1.md`             | `0.1`   | the Python checks and tools                                 |
 
 ## Verification
 
-Validation follows `specs-0.1.md` §7: read this file and every enabled spec, run every command of the `Verification`
+Validation follows `specs-0.2.md` §7: read this file and every enabled spec, run every command of the `Verification`
 section of each spec with `{scope}` replaced by the value below, then go through its `Manual review`, and report a table
 of spec, rule and status.
 
 | Spec                           | `{scope}`                                                                                                                                                        |
 | ------------------------------ | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| `coding/js-0.1.md`             | `src/wui-js/plugins`                                                                                                                                             |
-| `coding/js-components-0.1.md`  | `src/wui-js/plugins`                                                                                                                                             |
-| `coding/css-0.1.md`            | `src/wui-js/plugins`                                                                                                                                             |
-| `coding/css-components-0.1.md` | `src/wui-js/plugins/*/wuiplugin-*.css`                                                                                                                           |
+| `coding/js-0.2.md`             | `src/wui-js/plugins`                                                                                                                                             |
+| `coding/js-components-0.2.md`  | `src/wui-js/plugins`                                                                                                                                             |
+| `coding/css-0.2.md`            | `src/wui-js/plugins`                                                                                                                                             |
+| `coding/css-components-0.2.md` | `src/wui-js/plugins/*/wuiplugin-*.css`                                                                                                                           |
 | `coding/md-0.1.md`             | `docs/README-es.md` `docs/README-en.md` `docs/CHANGELOG-es.md` `docs/CHANGELOG-en.md` `docs/classes` `docs/specs/CODING.md` `docs/specs/class-order.md` `NPM.md` |
 | `coding/py-0.1.md`             | `tests` `tools`                                                                                                                                                  |
 
@@ -59,7 +59,7 @@ Library checks, run from the repository root (empty failure list = pass):
 
 ## Transversal rules
 
-`specs-0.1.md` §8 applies to every language: a comment only labels, with one line; it never explains. The rules of this
+`specs-0.2.md` §8 applies to every language: a comment only labels, with one line; it never explains. The rules of this
 library that apply to every language:
 
 - Each class has its own version `X.Y`, carried in its file names, its `@version` header and `static version`. A version
@@ -74,7 +74,7 @@ library that apply to every language:
 
 ## Explanations
 
-The reasons behind non-obvious decisions (specs-0.1.md §8) live in the class documentation (`docs/classes/<name>/`) and
+The reasons behind non-obvious decisions (specs-0.2.md §8) live in the class documentation (`docs/classes/<name>/`) and
 in the CHANGELOG entry of the change, never in code comments. This library has no codemap.
 
 ## Project specs

@@ -4,7 +4,7 @@
 
 # WUIPluginBodyTheme
 
-Versión: `0.16`
+Versión: `0.17`
 
 Plugin para el manejo de temas prediseñados y modo claro y oscuro.
 
@@ -22,8 +22,8 @@ WUIPluginBodyTheme provee soporte de temas para los siguientes componentes de WU
 - `wui-loader`
 - `wui-tooltip`
 - `wui-modal`
-- `wui-paging`
 - `wui-slider`
+- `wui-paging`
 - `wui-tabs`
 - `wui-menubar`
 - `wui-tree`
@@ -38,28 +38,35 @@ WUIPluginBodyTheme provee soporte de temas para los siguientes componentes de WU
 - `wui-switch`
 - `wui-intensity`
 - `wui-button`
+- `wui-buttonbar`
 - `wui-codebox`
 - `wui-markdown`
-- `wuiview-datalist` (paquete views): `--wuiview-datalist-header-button-width`, `--wuiview-datalist-header-button-height`, `--wuiview-datalist-mobile-header-button-width` y `--wuiview-datalist-mobile-header-button-height`
+- `wuiview-datalist` (paquete views): `--wuiview-datalist-header-button-width`, `--wuiview-datalist-header-button-height`, `--wuiview-datalist-mobile-header-button-width`, `--wuiview-datalist-mobile-header-button-height` y `--wuiview-datalist-header-remove-textcolor`
 
 ## Fuentes
 
 | Tipo | Archivo |
 | ---- | ------- |
-| CSS  | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.css) |
-| JS   | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.js) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/settings-0.16.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/settings-0.16.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/light-0.16.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/light-0.16.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/dark-0.16.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/dark-0.16.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/settings-0.1.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/settings-0.1.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/light-0.1.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/light-0.1.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/dark-0.1.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/dark-0.1.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css) |
+| JS   | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/settings-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/settings-0.17.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/light-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/light-0.17.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/dark-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/dark-0.17.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/settings-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/settings-0.2.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/light-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/light-0.2.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/dark-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/dark-0.2.css) |
 
 ## Dependencias
 
-| Clase     | Versión | Descripción |
-| --------- | :-----: | ----------- |
-| `WUIBody` | `0.10`  | Clase base extendida por el plugin. Requerida. |
+| Clase          | Versión | Descripción |
+| -------------- |:-------:| ----------- |
+| `WUIBody`      | `0.12`  | Clase base extendida por el plugin. Requerida. |
+| `WUIForm`      | `0.17`  | Componente cuyas variables mapea el plugin. |
+| `WUIButtonbar` |  `0.1`  | Componente cuyas variables mapea el plugin. |
+| `WUITabs`      |  `0.9`  | Componente cuyas variables mapea el plugin. |
+| `WUIMenubar`   | `0.12`  | Componente cuyas variables mapea el plugin. |
+| `WUIList`      | `0.14`  | Componente cuyas variables mapea el plugin. |
+| `WUITable`     | `0.15`  | Componente cuyas variables mapea el plugin. |
 
 ## Constructor
 
@@ -91,7 +98,7 @@ No posee propiedades de instancia.
 | Nombre    | Descripción |
 | --------- | ----------- |
 | `default` | Tema predeterminado. |
-| `ntapple` | Tema inspirado en las guías de interfaz de Apple (versión `0.1`): fuente del sistema, escala tipográfica de macOS (13px) e iOS (17px), superficies neutras, acento azul único, verde para el estado activado, materiales translúcidos y variantes de contraste aumentado. Se recomienda usarlo con `fieldMode: "auto"` en WUIForm, para que en escritorio la etiqueta quede a la izquierda del campo, como en las celdas de iOS y macOS. Archivos en `src/wui-js/plugins/bodytheme/ntapple/` con sufijo `-0.1`. Los botones de la cabecera y el cuerpo de los formularios, y los botones unidos (`join` de WUIButton), usan un contorno suave (`bordercolor-low`); en hover/focus, el texto sobre `bgcolor-over` queda bajo 4,5:1 (4,43 en claro, 3,76 en oscuro) como estado transitorio, igual que el botón `danger`. |
+| `ntapple` | Tema inspirado en las guías de interfaz de Apple (versión `0.2`): fuente del sistema, escala tipográfica de macOS (13px) e iOS (17px), superficies neutras, acento azul único, verde para el estado activado, materiales translúcidos y variantes de contraste aumentado. Se recomienda usarlo con `fieldLayout: "auto"` en WUIForm, para que en escritorio la etiqueta quede a la izquierda del campo, como en las celdas de iOS y macOS. Archivos en `src/wui-js/plugins/bodytheme/ntapple/` con sufijo `-0.2`. Los botones de la cabecera y el cuerpo de los formularios, y los botones unidos (`join` de WUIButton), usan un contorno suave (`bordercolor-low`); en hover/focus, el texto sobre `bgcolor-over` queda bajo 4,5:1 (4,43 en claro, 3,76 en oscuro) como estado transitorio, igual que el botón `danger`. Define la variante `tinted`, que se activa agregando esa clase al elemento con `wuiplugin-bodytheme`: en modo oscuro reemplaza los grises de superficie y borde por los que macOS tiñe con el tono del fondo de pantalla (`#1c2022`, `#2b3034`, `#363b3e`, `#393e42`, `#464b4f`, `#60676c`). Para teñirlos con otro tono, como el de una marca, se define `--wuiplugin-bodytheme-tintcolor-dark` en el elemento con `wuiplugin-bodytheme`: de ese color se toman el matiz y la saturación (`a b` de OKLab), y cada uso mantiene su luminosidad (por defecto `#2b3034`), incluido el fondo del botón seleccionado de WUIButtonbar; no aplica con `prefers-contrast: more`. |
 
 ## Variables CSS
 
@@ -179,10 +186,14 @@ El archivo del plugin declara todas las variables de los componentes (las de cad
 | ---------------- | ---------------------------------------------- | --------- | --------- |
 | `wui-modal`      | `--wui-modal-box-shadow`                       | `rgba(50, 50, 93, 0.25) 0px 50px 100px -20px, rgba(0, 0, 0, 0.3) 0px 30px 60px -30px` | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 10%) 0px 4px 12px` |
 | `wui-modal`      | `--wui-modal-box-bordercolor`                  | `var(--wuiplugin-bodytheme-bordercolor-high)` | `rgb(from var(--wuiplugin-bodytheme-bordercolor-high) r g b / 20%)` |
-| `wui-modal`      | `--wui-modal-footer-justify`                   | `center` | `flex-end` |
+| `wui-modal`      | `--wui-modal-footer-justify`                   | `center` | `center` |
 | `wui-modal`      | `--wui-modal-footer-horizontalmargin`          | `5px` | `20px` |
-| `wui-menubar`    | `--wui-menubar-shadow`                         | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px` | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 10%) 0px 4px 12px` |
+| `wui-tabs`       | `--wui-tabs-shadowcolor`                       | `var(--wuiplugin-bodytheme-shadowcolor-low)` | `none` |
+| `wui-tabs`       | `--wui-tabs-bgcolor`                           | `var(--wuiplugin-bodytheme-bgcolor-out)` | `transparent` |
+| `wui-tabs`       | `--wui-tabs-tab-margin`                        | `5px` | `3px` |
+| `wui-tabs`       | `--wui-tabs-tab-borderradius`                  | `calc(var(--wui-tabs-tab-height) / 2)` | `calc(var(--wui-tabs-tab-height) / 2)` |
 | `wui-menubar`    | `--wui-menubar-bar-bordercolor`                | `var(--wuiplugin-bodytheme-bordercolor-high)` | `rgb(from var(--wuiplugin-bodytheme-bordercolor-high) r g b / 20%)` |
+| `wui-menubar`    | `--wui-menubar-button-textsize`                | `var(--wuiplugin-bodytheme-textsize-small)` | `var(--wuiplugin-bodytheme-textsize-normal)` |
 | `wui-menubar`    | `--wui-menubar-mobile-bar-height`              | `50px` | `46px` |
 | `wui-menubar`    | `--wui-menubar-mobile-bar-bgcolor-top`         | `var(--wuiplugin-bodytheme-bordercolor-low)` | `rgb(from var(--wuiplugin-bodytheme-bgcolor-out) r g b / 72%)` |
 | `wui-menubar`    | `--wui-menubar-mobile-bar-bgcolor-bottom`      | `var(--wuiplugin-bodytheme-bordercolor-low)` | `rgb(from var(--wuiplugin-bodytheme-bgcolor-out) r g b / 72%)` |
@@ -191,8 +202,12 @@ El archivo del plugin declara todas las variables de los componentes (las de cad
 | `wui-menubar`    | `--wui-menubar-mobile-bar-button-borderradius` | `9999px` | `9999px` |
 | `wui-menubar`    | `--wui-menubar-mobile-bar-filter`              | `none` | `var(--wuiplugin-bodytheme-box-filter)` |
 | `wui-list`       | `--wui-list-shadow`                            | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px` | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 10%) 0px 4px 12px` |
+| `wui-list`       | `--wui-list-row-textcolor-out`                 | `var(--wuiplugin-bodytheme-textcolor-active)` | `rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 85%)` |
 | `wui-table`      | `--wui-table-shadow`                           | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px` | `rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 10%) 0px 4px 12px` |
 | `wui-form`       | `--wui-form-legend-texttransform`              | `none` | `none` |
+| `wui-form`       | `--wui-form-input-bordercolor-out`             | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%)` | `transparent` |
+| `wui-form`       | `--wui-form-input-borderradius`                | `calc(var(--wui-form-input-height) / 2)` | `var(--wuiplugin-bodytheme-borderradius-low)` |
+| `wui-form`       | `--wui-form-mobile-input-borderradius`         | `calc(var(--wui-form-mobile-input-height) / 2)` | `var(--wuiplugin-bodytheme-borderradius-low)` |
 | `wui-form`       | `--wui-form-button-bordercolor-out`            | `var(--wui-button-default-bordercolor-out)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
 | `wui-form`       | `--wui-form-button-bordercolor-disabled`       | `var(--wui-button-default-bordercolor-disabled)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
 | `wui-form`       | `--wui-form-button-bordercolor-submit-out`     | `var(--wui-button-submit-bordercolor-out)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
@@ -200,6 +215,7 @@ El archivo del plugin declara todas las variables de los componentes (las de cad
 | `wui-form`       | `--wui-form-button-bordercolor-danger-over`    | `var(--wui-button-danger-bordercolor-over)` | `var(--wuiplugin-bodytheme-utilitycolor-danger)` |
 | `wui-form`       | `--wui-form-button-bgcolor-out`                | `var(--wui-button-default-bgcolor-out)` | `var(--wuiplugin-bodytheme-bgcolor-field)` |
 | `wui-form`       | `--wui-form-button-bgcolor-over`               | `var(--wui-button-default-bgcolor-over)` | `var(--wuiplugin-bodytheme-bgcolor-over)` |
+| `wui-form`       | `--wui-form-message-highlight-bgcolor`         | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 90%)` | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 90%)` |
 | `wui-form`       | `--wui-form-mobile-textsize`                   | `max(16px, var(--wuiplugin-bodytheme-textsize-large))` | `var(--wuiplugin-bodytheme-textsize-xlarge)` |
 | `wui-form`       | `--wui-form-mobile-input-height`               | `32px` | `44px` |
 | `wui-datepicker` | `--wui-datepicker-box-month-titlecolor`        | `var(--wuiplugin-bodytheme-graycolor-half)` | `var(--wuiplugin-bodytheme-graycolor-low)` |
@@ -215,6 +231,7 @@ El archivo del plugin declara todas las variables de los componentes (las de cad
 | `wui-button`     | `--wui-button-danger-bgcolor-over`             | `var(--wuiplugin-bodytheme-utilitycolor-danger)` | `var(--wuiplugin-bodytheme-bgcolor-field)` |
 | `wui-button`     | `--wui-button-danger-textcolor-out`            | `var(--wuiplugin-bodytheme-textcolor-onaccent)` | `var(--wuiplugin-bodytheme-utilitycolor-danger)` |
 | `wui-button`     | `--wui-button-danger-textcolor-over`           | `var(--wuiplugin-bodytheme-textcolor-onaccent)` | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-danger) r g b / 75%)` |
+| `wui-button`     | `--wui-button-submit-bordercolor-disabled`     | `rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 20%)` | `rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 10%)` |
 | `wui-button`     | `--wui-button-join-bordercolor-out`            | `var(--wui-button-default-bordercolor-out)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
 | `wui-button`     | `--wui-button-join-bordercolor-disabled`       | `var(--wui-button-default-bordercolor-disabled)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
 | `wui-button`     | `--wui-button-join-bordercolor-submit-out`     | `var(--wui-button-submit-bordercolor-out)` | `var(--wuiplugin-bodytheme-bordercolor-low)` |
@@ -230,6 +247,22 @@ El archivo del plugin declara todas las variables de los componentes (las de cad
 | `wui-button`     | `--wui-button-join-separatorcolor-disabled`    | `var(--wui-button-default-bordercolor-disabled)` | `var(--wui-button-default-bordercolor-disabled)` |
 | `wui-button`     | `--wui-button-mobile-default-height`           | `40px` | `44px` |
 | `wui-button`     | `--wui-button-mobile-submit-height`            | `40px` | `44px` |
+| `wui-buttonbar`  | `--wui-buttonbar-shadow`                       | `rgba(50, 50, 93, .25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px` | `none` |
+| `wui-buttonbar`  | `--wui-buttonbar-bordercolor`                  | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%)` | `light-dark(rgb(from #000 r g b / 10%), rgb(from #fff r g b / 12%))` |
+| `wui-buttonbar`  | `--wui-buttonbar-borderwidth`                  | `1px` | `1px` |
+| `wui-buttonbar`  | `--wui-buttonbar-bgcolor`                      | `transparent` | `var(--wuiplugin-bodytheme-bgcolor-field)` |
+| `wui-buttonbar`  | `--wui-buttonbar-padding`                      | `0px` | `2px` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-height`                | `30px` | `28px` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-shadow-selected`       | `none` | `rgb(from #000 r g b / 12%) 0px 3px 8px, rgb(from #000 r g b / 4%) 0px 3px 1px` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-bgcolor-selected`      | `var(--wuiplugin-bodytheme-utilitycolor-highlight)` | `light-dark(var(--wuiplugin-bodytheme-graycolor-max-light), var(--wuiplugin-bodytheme-graycolor-low-light))` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-iconsize`              | `24px` | `20px` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-textcolor-out`         | `var(--wuiplugin-bodytheme-utilitycolor-highlight)` | `var(--wuiplugin-bodytheme-textcolor-active)` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-textcolor-over`        | `var(--wuiplugin-bodytheme-utilitycolor-highlight)` | `var(--wuiplugin-bodytheme-utilitycolor-highlight)` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-textcolor-selected`    | `var(--wuiplugin-bodytheme-textcolor-onaccent)` | `var(--wuiplugin-bodytheme-textcolor-active)` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-textsize`              | `var(--wuiplugin-bodytheme-textsize-large)` | `var(--wuiplugin-bodytheme-textsize-normal)` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-separatorcolor-out`    | `rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%)` | `var(--wuiplugin-bodytheme-bordercolor-high)` |
+| `wui-buttonbar`  | `--wui-buttonbar-button-separatorcolor-disabled` | `rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 20%)` | `var(--wuiplugin-bodytheme-bordercolor-high)` |
+| `wui-buttonbar`  | `--wui-buttonbar-mobile-button-textsize`       | `var(--wuiplugin-bodytheme-textsize-xlarge)` | `var(--wuiplugin-bodytheme-textsize-large)` |
 
 > [!NOTE]
 > El script `tests/settings-check.py` compara la estructura de cada tema con la del tema `default` y falla si difieren los bloques, las secciones o el conjunto u orden de las variables.
@@ -242,7 +275,7 @@ El plugin aplica `--wuiplugin-bodytheme-textfont` y `--wuiplugin-bodytheme-bgcol
 
 | Consulta                                        | Efecto |
 | ----------------------------------------------- | ------ |
-| `@media (prefers-reduced-motion: reduce)`       | Anula las transiciones de modal, paginado, slider y cambio de esquema de color. |
+| `@media (prefers-reduced-motion: reduce)`       | Anula las transiciones de modal, slider, paginado y cambio de esquema de color. |
 | `@media (prefers-reduced-transparency: reduce)` | Quita el filtro de fondo de las cajas flotantes y vuelve opacas las cajas de `wui-timepicker` y `wui-colorpicker`. Cada tema define además, en su archivo de configuración, el fondo y el filtro de la barra móvil de `wui-menubar`. |
 | `@media (prefers-contrast: more)`               | Definida por cada tema en su archivo de configuración (`default` y `ntapple`), con variantes de mayor contraste de sus colores. |
 
@@ -258,7 +291,7 @@ Recomendado si no se requiere cambiar entre modos claro y oscuro dinámicamente.
 Cabecera HTML:
 
 ```html
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/dark-0.16.css">
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/dark-0.17.css">
 ```
 
 Código HTML:
@@ -269,7 +302,7 @@ Código HTML:
 
 **Usando instanciamiento de la clase JS:**
 
-Requiere la implementación de la clase JS `WUIBody`, los archivos JS/CSS del plugin `wuiplugin-bodytheme-0.16.{js,css}` y el archivo CSS de configuración del tema `wui-js/plugins/bodytheme/{nombre}/settings-{versión}.css`.
+Requiere la implementación de la clase JS `WUIBody`, los archivos JS/CSS del plugin `wuiplugin-bodytheme-0.17.{js,css}` y el archivo CSS de configuración del tema `wui-js/plugins/bodytheme/{nombre}/settings-{versión}.css`.
 Adicionalmente el visualizador donde se despliegue debe tener soporte para la función CSS `light-dark()` [https://www.w3schools.com/cssref/func_light-dark.php](https://www.w3schools.com/cssref/func_light-dark.php)
 
 Código CSS:
@@ -294,11 +327,11 @@ Cabecera HTML:
 
 ```html
 <link type="text/css" rel="stylesheet" href="./libraries/wui-js/main/switch/wui-switch-0.10.css">
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.css">
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/settings-0.16.css">
-<script type="text/javascript" src="./libraries/wui-js/main/body/wui-body-0.11.js"></script>
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css">
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/settings-0.17.css">
+<script type="text/javascript" src="./libraries/wui-js/main/body/wui-body-0.12.js"></script>
 <script type="text/javascript" src="./libraries/wui-js/main/switch/wui-switch-0.10.js"></script>
-<script type="text/javascript" src="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.js"></script>
+<script type="text/javascript" src="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js"></script>
 ```
 
 > [!TIP]
@@ -352,7 +385,7 @@ python ./bodytheme-clone.py -d <directorio-temas> -s <tema-origen> -S <versión-
 | --------------------------- | --------------------------------- | ----------- |
 | `-d`,<br>`--directory`      | `../src/wui-js/plugins/bodytheme` | Directorio base de temas. |
 | `-s`,<br>`--source`         | `default`                         | Nombre del tema a clonar. |
-| `-S`,<br>`--source-version` | `0.16`                            | Versión del tema a clonar. |
+| `-S`,<br>`--source-version` | `0.17`                            | Versión del tema a clonar. |
 | `-n`,<br>`--name`           | _(requerido)_                     | Nombre del nuevo tema. |
 | `-v`,<br>`--version`        | `0.1`                             | Versión del nuevo tema. |
 
@@ -362,7 +395,7 @@ El archivo de salida se genera en `{directorio}/{nombre}/settings-{versión}.css
 
 El script `tools/bodytheme-css-maker.py` crea archivos CSS estandarizados resolviendo todas las referencias a `var()` del archivo fuente, produciendo un CSS plano por cada modo de color. Lee la configuración de variables desde el archivo `{directorio}/{nombre}/settings-{versión}.css`.
 
-Cada archivo generado incluye los tokens del tema resueltos, las variables de los componentes (con las redefiniciones `--wui-*` del archivo de configuración, resolviendo `light-dark()` según el modo), la regla de fuente y fondo de página, los bloques `@media` de preferencias de accesibilidad del plugin y los bloques `@media` del archivo de configuración, con solo los valores que cambian.
+Cada archivo generado incluye los tokens del tema resueltos, las variables de los componentes (con las redefiniciones `--wui-*` del archivo de configuración, resolviendo `light-dark()` según el modo), la regla de fuente y fondo de página, los bloques `@media` de preferencias de accesibilidad del plugin y los bloques `@media` del archivo de configuración, con solo los valores que cambian. Los bloques de variantes, cuyo selector suma una clase al del tema (`.wuiplugin-bodytheme.ntapple.tinted`), quedan fuera: un archivo generado representa un solo modo del tema base.
 
 ```bash
 python ./bodytheme-css-maker.py
@@ -372,10 +405,10 @@ python ./bodytheme-css-maker.py -p <ruta-css-plugin> -d <directorio-temas> -n <n
 
 | Opción                 | Predeterminado                                                 | Descripción |
 | ---------------------- | -------------------------------------------------------------- | ----------- |
-| `-p`,<br>`--plugin`    | `../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.16.css` | Ruta al archivo CSS fuente del plugin bodytheme. |
+| `-p`,<br>`--plugin`    | `../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css` | Ruta al archivo CSS fuente del plugin bodytheme. |
 | `-d`,<br>`--directory` | `../src/wui-js/plugins/bodytheme`                              | Directorio base de temas. |
 | `-n`,<br>`--name`      | `default`                                                      | Nombre del tema. |
-| `-v`,<br>`--version`   | `0.16`                                                         | Versión del tema. |
+| `-v`,<br>`--version`   | `0.17`                                                         | Versión del tema. |
 
 Los archivos de salida se generan en `{directorio}/{nombre}/` con los nombres `light-{versión}.css` y `dark-{versión}.css`.
 
@@ -523,7 +556,7 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wuiplugin-bodytheme-textcolor-active-dark: #f3f4f6;
 	--wuiplugin-bodytheme-textcolor-focus-dark: #fff;
 	--wuiplugin-bodytheme-textcolor-onaccent-dark: #000;
-	--wuiplugin-bodytheme-textcolor-highlight-dark: #00000099;
+	--wuiplugin-bodytheme-textcolor-highlight-dark: #fff;
 	--wuiplugin-bodytheme-utilitycolor-highlight-dark: #1e90ff;
 	--wuiplugin-bodytheme-utilitycolor-success-dark: #22c55e;
 	--wuiplugin-bodytheme-utilitycolor-warning-dark: #f59e0b;
@@ -558,7 +591,10 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wui-modal-box-bordercolor: var(--wuiplugin-bodytheme-bordercolor-high);
 	--wui-modal-footer-justify: center;
 	--wui-modal-footer-horizontalmargin: 5px;
-	--wui-menubar-shadow: rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px;
+	--wui-tabs-shadowcolor: var(--wuiplugin-bodytheme-shadowcolor-low);
+	--wui-tabs-bgcolor: var(--wuiplugin-bodytheme-bgcolor-out);
+	--wui-tabs-tab-margin: 5px;
+	--wui-tabs-tab-borderradius: calc(var(--wui-tabs-tab-height) / 2);
 	--wui-menubar-bar-bordercolor: var(--wuiplugin-bodytheme-bordercolor-high);
 	--wui-menubar-mobile-bar-height: 50px;
 	--wui-menubar-mobile-bar-bgcolor-top: var(--wuiplugin-bodytheme-bordercolor-low);
@@ -570,6 +606,9 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wui-list-shadow: rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px;
 	--wui-table-shadow: rgb(from var(--wuiplugin-bodytheme-shadowcolor-low) r g b / 40%) 0px 4px 12px;
 	--wui-form-legend-texttransform: none;
+	--wui-form-input-bordercolor-out: rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%);
+	--wui-form-input-borderradius: calc(var(--wui-form-input-height) / 2);
+	--wui-form-mobile-input-borderradius: calc(var(--wui-form-mobile-input-height) / 2);
 	--wui-form-button-bordercolor-out: var(--wui-button-default-bordercolor-out);
 	--wui-form-button-bordercolor-disabled: var(--wui-button-default-bordercolor-disabled);
 	--wui-form-button-bordercolor-submit-out: var(--wui-button-submit-bordercolor-out);
@@ -577,6 +616,7 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wui-form-button-bordercolor-danger-over: var(--wui-button-danger-bordercolor-over);
 	--wui-form-button-bgcolor-out: var(--wui-button-default-bgcolor-out);
 	--wui-form-button-bgcolor-over: var(--wui-button-default-bgcolor-over);
+	--wui-form-message-highlight-bgcolor: rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 90%);
 	--wui-form-mobile-textsize: max(16px, var(--wuiplugin-bodytheme-textsize-large));
 	--wui-form-mobile-input-height: 32px;
 	--wui-datepicker-box-month-titlecolor: var(--wuiplugin-bodytheme-graycolor-half);
@@ -592,6 +632,7 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wui-button-danger-bgcolor-over: var(--wuiplugin-bodytheme-utilitycolor-danger);
 	--wui-button-danger-textcolor-out: var(--wuiplugin-bodytheme-textcolor-onaccent);
 	--wui-button-danger-textcolor-over: var(--wuiplugin-bodytheme-textcolor-onaccent);
+	--wui-button-submit-bordercolor-disabled: rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 20%);
 	--wui-button-join-bordercolor-out: var(--wui-button-default-bordercolor-out);
 	--wui-button-join-bordercolor-disabled: var(--wui-button-default-bordercolor-disabled);
 	--wui-button-join-bordercolor-submit-out: var(--wui-button-submit-bordercolor-out);
@@ -607,6 +648,22 @@ Modifica `src/wui-js/plugins/bodytheme/my-theme/settings-0.1.css` con los valore
 	--wui-button-join-separatorcolor-disabled: var(--wui-button-default-bordercolor-disabled);
 	--wui-button-mobile-default-height: 40px;
 	--wui-button-mobile-submit-height: 40px;
+	--wui-buttonbar-shadow: rgba(50, 50, 93, .25) 0px 13px 27px -5px, rgba(0, 0, 0, 0.3) 0px 8px 16px -8px;
+	--wui-buttonbar-bordercolor: rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%);
+	--wui-buttonbar-borderwidth: 1px;
+	--wui-buttonbar-bgcolor: transparent;
+	--wui-buttonbar-padding: 0px;
+	--wui-buttonbar-button-height: 30px;
+	--wui-buttonbar-button-shadow-selected: none;
+	--wui-buttonbar-button-bgcolor-selected: var(--wuiplugin-bodytheme-utilitycolor-highlight);
+	--wui-buttonbar-button-iconsize: 24px;
+	--wui-buttonbar-button-textcolor-out: var(--wuiplugin-bodytheme-utilitycolor-highlight);
+	--wui-buttonbar-button-textcolor-over: var(--wuiplugin-bodytheme-utilitycolor-highlight);
+	--wui-buttonbar-button-textcolor-selected: var(--wuiplugin-bodytheme-textcolor-onaccent);
+	--wui-buttonbar-button-textsize: var(--wuiplugin-bodytheme-textsize-large);
+	--wui-buttonbar-button-separatorcolor-out: rgb(from var(--wuiplugin-bodytheme-utilitycolor-highlight) r g b / 20%);
+	--wui-buttonbar-button-separatorcolor-disabled: rgb(from var(--wuiplugin-bodytheme-textcolor-active) r g b / 20%);
+	--wui-buttonbar-mobile-button-textsize: var(--wuiplugin-bodytheme-textsize-xlarge);
 }
 
 @media (prefers-contrast: more) {
@@ -663,7 +720,7 @@ Para el modo dinámico, activa el tema en el elemento raíz e incluye el archivo
 Ejecuta desde el directorio `tools/`:
 
 ```bash
-python bodytheme-css-maker.py -n my-theme
+python bodytheme-css-maker.py -n my-theme -v 0.1
 ```
 
 Los archivos `light-0.1.css` y `dark-0.1.css` se generan en `src/wui-js/plugins/bodytheme/my-theme/`.

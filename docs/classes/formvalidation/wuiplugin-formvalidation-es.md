@@ -21,7 +21,7 @@ Los campos de tipo arreglo (`name="...[]"`) se soportan de forma transparente: c
 
 | Clase     | Versión | Descripción |
 | --------- |:-------:| ----------- |
-| `WUIForm` | `0.16`  | Clase base extendida por el plugin. Requerida. |
+| `WUIForm` | `0.17`  | Clase base extendida por el plugin. Requerida. |
 
 ## Fuentes
 
@@ -51,7 +51,7 @@ No posee propiedades de instancia.
 | ----------------- | ----------- | ----------- |
 | getNames          | `array`     | `validation.getNames()`<br><br>Retorna el atributo `name` de cada input marcado con la clase `.validate` dentro del cuerpo del formulario. |
 | getValues         | `object`    | `validation.getValues()`<br><br>Retorna un mapa `{ nombre: valor }` construido a partir de `getNames()` y `getValue(name, position)`. Para inputs de tipo arreglo (`name="...[]"`), el valor en esa clave es un `array` con una entrada por ocurrencia, indexada por posición. |
-| prepare           | `void`      | `validation.prepare()`<br><br>Conecta cada input `.validate`: al enfocarse, limpia su estado `invalid` (restableciendo inputs de contraseña y alternando el `.wui-icon` final); para inputs cuyo nombre coincida con `/password/i`, además conecta un evento de clic sobre el ícono final para alternar el `type` del input entre `password` y `text`. |
+| prepare           | `void`      | `validation.prepare()`<br><br>Conecta cada input `.validate`: al enfocarse (`focus` en el input) o, si el input es el de un componente WUI `selectpicker`, `datepicker`, `timepicker`, `colorpicker`, `switch` o `intensity`, al recibir `focusin` o `click` en el componente (no en su input interno), limpia su estado `invalid` (un componente con la clase `disabled` no lo limpia) (restableciendo inputs de contraseña y alternando el `.wui-icon` final); para inputs cuyo nombre coincida con `/password/i`, además conecta un evento de clic sobre el ícono final para alternar el `type` del input entre `password` y `text`. |
 | clear             | `void`      | `validation.clear()`<br><br>Elimina la clase `invalid` de cada campo `.invalid`. |
 | reset             | `void`      | `validation.reset()`<br><br>Elimina la clase `invalid` de cada campo `.invalid` y deja el valor de la entrada de datos vacío. |
 | resetAll          | `void`      | `validation.resetAll()`<br><br>Elimina la clase `invalid` de cada campo con entrada de dato `.validate` y deja el valor de la entrada de datos vacío. |
@@ -64,7 +64,7 @@ No posee propiedades de instancia.
 Cabecera HTML:
 
 ```html
-<script type="text/javascript" src="./libraries/wui-js/main/form/wui-form-0.16.js"></script>
+<script type="text/javascript" src="./libraries/wui-js/main/form/wui-form-0.17.js"></script>
 <script type="text/javascript" src="./libraries/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.4.js"></script>
 ```
 

@@ -1,6 +1,6 @@
 {
 	"name": "@wui-js/plugins",
-	"version": "0.17.0",
+	"version": "0.18.0",
 	"license": "Apache-2.0",
 	"author": "Sergio E. Belmar V. <wuijs.project@gmail.com>",
 	"description": "WUI/JS Plugins Lib - Open-source JavaScript/CSS library of plugins for WUI/JS Main Lib classes: body themes, form validation and form HTTP submission.",
