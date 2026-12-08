@@ -8,7 +8,7 @@ import argparse
 # Default arguments
 DEFAULT_THEMES_DIR     = "../src/wui-js/plugins/bodytheme"
 DEFAULT_SOURCE         = "default"
-DEFAULT_SOURCE_VERSION = "0.17"
+DEFAULT_SOURCE_VERSION = "0.18"
 DEFAULT_VERSION        = "0.1"
 
 # Get arguments

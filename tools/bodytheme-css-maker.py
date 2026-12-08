@@ -6,10 +6,10 @@ import re
 import argparse
 
 # Default arguments
-DEFAULT_SOURCE_PATH = "../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css"
+DEFAULT_SOURCE_PATH = "../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.css"
 DEFAULT_THEMES_DIR  = "../src/wui-js/plugins/bodytheme"
 DEFAULT_NAME        = "default"
-DEFAULT_VERSION     = "0.17"
+DEFAULT_VERSION     = "0.18"
 
 # Get arguments
 parser = argparse.ArgumentParser(
@@ -136,7 +136,7 @@ def parseSettingsFile(filepath, targetTheme):
 
 def parseCssFile(filepath):
 	"""
-	Reads the base CSS file (e.g. wuiplugin-bodytheme-0.17.css) and extracts:
+	Reads the base CSS file (e.g. wuiplugin-bodytheme-0.18.css) and extracts:
 	  - header     : leading comment block
 	  - components : list of items (vars, comments, empty lines) inside
 					 the .wuiplugin-bodytheme { } variables block

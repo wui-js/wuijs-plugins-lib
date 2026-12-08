@@ -4,7 +4,7 @@
 
 # WUIPluginBodyTheme
 
-Version: `0.17`
+Version: `0.18`
 
 Plugin for managing pre-designed themes and light and dark modes.
 
@@ -47,14 +47,14 @@ WUIPluginBodyTheme provides theme support for the following WUI/JS Main Lib comp
 
 | Type | File |
 | ---- | ---- |
-| CSS  | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css) |
-| JS   | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/settings-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/settings-0.17.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/light-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/light-0.17.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/default/dark-0.17.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/dark-0.17.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/settings-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/settings-0.2.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/light-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/light-0.2.css) |
-| CSS  | [src/wui-js/plugins/bodytheme/ntapple/dark-0.2.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/dark-0.2.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.css) |
+| JS   | [src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.js) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/settings-0.18.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/settings-0.18.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/light-0.18.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/light-0.18.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/default/dark-0.18.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/default/dark-0.18.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/settings-0.3.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/settings-0.3.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/light-0.3.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/light-0.3.css) |
+| CSS  | [src/wui-js/plugins/bodytheme/ntapple/dark-0.3.css](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/bodytheme/ntapple/dark-0.3.css) |
 
 ## Dependencies
 
@@ -98,7 +98,7 @@ It does not have instance properties.
 | Name      | Description |
 | --------- | ----------- |
 | `default` | Default theme. |
-| `ntapple` | Theme inspired by Apple's interface guidelines (version `0.2`): system font, macOS (13px) and iOS (17px) type scale, neutral surfaces, a single blue accent, green for the activated state, translucent materials and increased contrast variants. Using it with `fieldLayout: "auto"` in WUIForm is recommended, so that on desktop the label sits to the left of the field, as in iOS and macOS cells. Files in `src/wui-js/plugins/bodytheme/ntapple/` with the `-0.2` suffix. Form header and body buttons, and joined buttons (`join` of WUIButton), use a soft outline (`bordercolor-low`); on hover/focus, the text over `bgcolor-over` stays below 4.5:1 (4.43 light, 3.76 dark) as a transient state, like the `danger` button. It defines the `tinted` variant, enabled by adding that class to the element with `wuiplugin-bodytheme`: in dark mode it replaces the surface and border grays with the ones macOS tints with the wallpaper tone (`#1c2022`, `#2b3034`, `#363b3e`, `#393e42`, `#464b4f`, `#60676c`). To tint them with another tone, such as a brand one, define `--wuiplugin-bodytheme-tintcolor-dark` on the element with `wuiplugin-bodytheme`: its hue and chroma (OKLab `a b`) are taken and each role keeps its lightness (default `#2b3034`), including the WUIButtonbar selected button background; it does not apply with `prefers-contrast: more`. |
+| `ntapple` | Theme inspired by Apple's interface guidelines (version `0.3`): system font, macOS (13px) and iOS (17px) type scale, neutral surfaces, a single blue accent, green for the activated state, translucent materials and increased contrast variants. Using it with `fieldLayout: "auto"` in WUIForm is recommended, so that on desktop the label sits to the left of the field, as in iOS and macOS cells. Files in `src/wui-js/plugins/bodytheme/ntapple/` with the `-0.2` suffix. Form header and body buttons, and joined buttons (`join` of WUIButton), use a soft outline (`bordercolor-low`); on hover/focus, the text over `bgcolor-over` stays below 4.5:1 (4.43 light, 3.76 dark) as a transient state, like the `danger` button. It defines the `tinted` variant, enabled by adding that class to the element with `wuiplugin-bodytheme`: in dark mode it replaces the surface and border grays with the ones macOS tints with the wallpaper tone (`#1c2022`, `#2b3034`, `#363b3e`, `#393e42`, `#464b4f`, `#60676c`). To tint them with another tone, such as a brand one, define `--wuiplugin-bodytheme-tintcolor-dark` on the element with `wuiplugin-bodytheme`: its hue and chroma (OKLab `a b`) are taken and each role keeps its lightness (default `#2b3034`), including the WUIButtonbar selected button background; it does not apply with `prefers-contrast: more`. |
 
 ## CSS Variables
 
@@ -291,7 +291,7 @@ Recommended if dynamic switching between light and dark modes is not required.
 HTML head:
 
 ```html
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/dark-0.17.css">
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/dark-0.18.css">
 ```
 
 HTML code:
@@ -302,7 +302,7 @@ HTML code:
 
 **Using JS class instantiation:**
 
-It requires the implementation of the JS class `WUIBody`, the plugin JS/CSS files `wuiplugin-bodytheme-0.17.{js,css}` and the theme settings CSS file `wui-js/plugins/bodytheme/{name}/settings-{version}.css`.
+It requires the implementation of the JS class `WUIBody`, the plugin JS/CSS files `wuiplugin-bodytheme-0.18.{js,css}` and the theme settings CSS file `wui-js/plugins/bodytheme/{name}/settings-{version}.css`.
 Additionally, the viewer where it is displayed must support the CSS function `light-dark()` [https://www.w3schools.com/cssref/func_light-dark.php](https://www.w3schools.com/cssref/func_light-dark.php)
 
 CSS code:
@@ -327,11 +327,11 @@ HTML head:
 
 ```html
 <link type="text/css" rel="stylesheet" href="./libraries/wui-js/main/switch/wui-switch-0.10.css">
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css">
-<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/settings-0.17.css">
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.css">
+<link type="text/css" rel="stylesheet" href="./libraries/wui-js/plugins/bodytheme/default/settings-0.18.css">
 <script type="text/javascript" src="./libraries/wui-js/main/body/wui-body-0.12.js"></script>
 <script type="text/javascript" src="./libraries/wui-js/main/switch/wui-switch-0.10.js"></script>
-<script type="text/javascript" src="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.js"></script>
+<script type="text/javascript" src="./libraries/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.js"></script>
 ```
 
 > [!TIP]
@@ -385,7 +385,7 @@ python ./bodytheme-clone.py -d <themes-directory> -s <source-theme> -S <source-t
 | --------------------------- | --------------------------------- | ----------- |
 | `-d`,<br>`--directory`      | `../src/wui-js/plugins/bodytheme` | Themes base directory. |
 | `-s`,<br>`--source`         | `default`                         | Name of the theme to clone. |
-| `-S`,<br>`--source-version` | `0.17`                            | Version of the theme to clone. |
+| `-S`,<br>`--source-version` | `0.18`                            | Version of the theme to clone. |
 | `-n`,<br>`--name`           | _(required)_                      | Name of the new theme. |
 | `-v`,<br>`--version`        | `0.1`                             | Version of the new theme. |
 
@@ -405,10 +405,10 @@ python ./bodytheme-css-maker.py -p <plugin-css-path> -d <themes-directory> -n <t
 
 | Option                 | Default value                                                  | Description |
 | ---------------------- | -------------------------------------------------------------- | ----------- |
-| `-p`,<br>`--plugin`    | `../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.17.css` | Path to the bodytheme plugin CSS source file. |
+| `-p`,<br>`--plugin`    | `../src/wui-js/plugins/bodytheme/wuiplugin-bodytheme-0.18.css` | Path to the bodytheme plugin CSS source file. |
 | `-d`,<br>`--directory` | `../src/wui-js/plugins/bodytheme`                              | Themes base directory. |
 | `-n`,<br>`--name`      | `default`                                                      | Theme name. |
-| `-v`,<br>`--version`   | `0.17`                                                         | Theme version. |
+| `-v`,<br>`--version`   | `0.18`                                                         | Theme version. |
 
 Output files are generated in `{directory}/{name}/` with the names `light-{version}.css` and `dark-{version}.css`.
 

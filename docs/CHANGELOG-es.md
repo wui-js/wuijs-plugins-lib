@@ -7,6 +7,17 @@
 
 # Registro de Cambios
 
+## [v0.18.1] - 2026-12-06
+
+Características:
+
+1. Se sincronizó la versión con `wuijs-main-lib` `0.18.1`.
+2. Se actualizó versión clase WUIPluginBodyTheme a `0.18`.
+	- Se actualizó el tema `default` a `0.18` (`default/settings-0.18.css`, `light-0.18.css` y `dark-0.18.css`) y el tema `ntapple` a `0.3` (`ntapple/settings-0.3.css`, `light-0.3.css` y `dark-0.3.css`).
+	- El color del texto de las filas deshabilitadas de los componentes `WUIList` y `WUITable` (`--wui-list-row-textcolor-disabled` y `--wui-table-row-textcolor-disabled`) pasó a ser el color del texto de la fila en estado `out` con una opacidad del `40%`, en los modos claro y oscuro, en el modo de alto contraste y en el archivo del núcleo `wuiplugin-bodytheme-0.18.css`.
+3. Se actualizó versión clase WUIPluginFormValidation a `0.5`.
+	- Se agregó el método `sort` a `form.validation`, que ordena las validaciones según el orden de los campos del formulario.
+
 ## [v0.18.0] - 2026-12-05
 
 Características:

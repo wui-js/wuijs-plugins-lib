@@ -4,7 +4,7 @@
 
 # WUIPluginFormValidation
 
-Versión: `0.4`
+Versión: `0.5`
 
 Extensión de validación de campos para WUIForm.
 
@@ -27,7 +27,7 @@ Los campos de tipo arreglo (`name="...[]"`) se soportan de forma transparente: c
 
 | Tipo | Archivo |
 | ---- | ------- |
-| JS   | [src/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.4.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.4.js) |
+| JS   | [src/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.5.js](https://github.com/wui-js/wuijs-plugins-lib/blob/main/src/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.5.js) |
 
 ## Constructor
 
@@ -51,6 +51,7 @@ No posee propiedades de instancia.
 | ----------------- | ----------- | ----------- |
 | getNames          | `array`     | `validation.getNames()`<br><br>Retorna el atributo `name` de cada input marcado con la clase `.validate` dentro del cuerpo del formulario. |
 | getValues         | `object`    | `validation.getValues()`<br><br>Retorna un mapa `{ nombre: valor }` construido a partir de `getNames()` y `getValue(name, position)`. Para inputs de tipo arreglo (`name="...[]"`), el valor en esa clave es un `array` con una entrada por ocurrencia, indexada por posición. |
+| sort              | `array`     | `validation.sort(validations)`<br><br>Parámetros:<br>**• validations:** `array` de identificadores de error de validación prefijados con el nombre del campo.<br><br>Retorna una copia de `validations` ordenada según el orden de los campos `.validate` del formulario, con la misma regla de prefijo de `validate()`. No modifica el `array` recibido; los identificadores sin campo van al final y los de un mismo campo conservan su orden relativo. Ejemplo: `form.validation.sort(["passwordEmpty", "emailEmpty"])` retorna `["emailEmpty", "passwordEmpty"]` si `email` precede a `password`. |
 | prepare           | `void`      | `validation.prepare()`<br><br>Conecta cada input `.validate`: al enfocarse (`focus` en el input) o, si el input es el de un componente WUI `selectpicker`, `datepicker`, `timepicker`, `colorpicker`, `switch` o `intensity`, al recibir `focusin` o `click` en el componente (no en su input interno), limpia su estado `invalid` (un componente con la clase `disabled` no lo limpia) (restableciendo inputs de contraseña y alternando el `.wui-icon` final); para inputs cuyo nombre coincida con `/password/i`, además conecta un evento de clic sobre el ícono final para alternar el `type` del input entre `password` y `text`. |
 | clear             | `void`      | `validation.clear()`<br><br>Elimina la clase `invalid` de cada campo `.invalid`. |
 | reset             | `void`      | `validation.reset()`<br><br>Elimina la clase `invalid` de cada campo `.invalid` y deja el valor de la entrada de datos vacío. |
@@ -65,7 +66,7 @@ Cabecera HTML:
 
 ```html
 <script type="text/javascript" src="./libraries/wui-js/main/form/wui-form-0.17.js"></script>
-<script type="text/javascript" src="./libraries/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.4.js"></script>
+<script type="text/javascript" src="./libraries/wui-js/plugins/formvalidation/wuiplugin-formvalidation-0.5.js"></script>
 ```
 
 Código HTML:
